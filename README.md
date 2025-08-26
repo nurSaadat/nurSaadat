@@ -21,8 +21,8 @@ I’m a software engineer who loves building beautiful and user-friendly apps. I
 <!-- Connect With Me -->
 ### 🔗 Connect With Me  
 <p align="center">
-  <a href="mailto@nursultan.saadat@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-BE2BC0?style=for-the-badge&logo=twitter&logoColor=white"/></a>
-  <a href="https://nursaadat.dev" target="_blank"><img src="https://img.shields.io/badge/Articles-541899?style=for-the-badge"/></a>
+  <a href="mailto:nursultan.saadat@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-BE2BC0?style=for-the-badge&logo=twitter&logoColor=white"/></a>
+  <a href="https://nursaadat.dev/blog" target="_blank"><img src="https://img.shields.io/badge/Articles-541899?style=for-the-badge"/></a>
   <a href="https://linkedin.com/in/saadat-nursultan" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://x.com/SaadatNursultan" target="_blank"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/></a>
   
