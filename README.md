@@ -8,8 +8,8 @@ I’m a software engineer who loves building beautiful and user-friendly apps. I
 
 <!-- GitHub Stats -->
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=nursaadat&show_icons=true&theme=radical&hide_border=true" height="170" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nursaadat&layout=compact&theme=radical&hide_border=true" height="170" />
+<!-- <img src="https://github-readme-stats.vercel.app/api?username=nursaadat&show_icons=true&theme=radical&hide_border=true" height="170" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nursaadat&layout=compact&theme=radical&hide_border=true" height="170" /> -->
 <!-- https://github-readme-streak-stats.herokuapp.com/?user=nursaadat&theme=radical&hide_border=true -->
 </p>
 
