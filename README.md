@@ -4,7 +4,7 @@
 
 Hey there!👋 
 
-I’m a software engineer who loves building beautiful and user-friendly apps. I’ve spent over **4 years** crafting **front-end** & **mobile** experiences.
+I’m a software engineer who loves building beautiful and user-friendly apps. I’ve spent over **5 years** crafting **front-end** & **mobile** experiences.
 
 <!-- GitHub Stats -->
 <p align="center">
