@@ -1,8 +1,4 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:541899,100:BE2BC0&height=200&section=header&text=Saadat%20Nursultan&fontSize=50&fontColor=ffffff&animation=fadeIn&desc=Software%20Engineer%20%C2%B7%20Frontend%20%26%20Mobile&descAlignY=65&descSize=18" />
-</p>
-
-<p align="center">
   <a href="https://nursaadat.dev"><img src="https://img.shields.io/badge/nursaadat.dev-541899?style=flat-square&logo=googlechrome&logoColor=white" /></a>
   <a href="https://linkedin.com/in/saadat-nursultan"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" /></a>
   <a href="https://x.com/SaadatNursultan"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" /></a>
