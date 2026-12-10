@@ -12,7 +12,7 @@ I have spent **5+ years** building **frontend** and **mobile** apps that people 
 
 ### 🧭 Experience
 
-- 🌍 **Software Engineer at Isometric**, named one of the fastest-growing tech companies in the [Sifted Future 50](https://www.linkedin.com/posts/isometric-hq_isometric-has-been-named-one-of-the-fastest-growing-activity-7536016629072318464-9sE3). Built the carbon removal registry. 
+- 🌍 **Software Engineer at Isometric**,one of the fastest-growing tech companies in the [Sifted Future 50](https://www.linkedin.com/posts/isometric-hq_isometric-has-been-named-one-of-the-fastest-growing-activity-7536016629072318464-9sE3). 
 - 🍳 **Software Engineer at UNOX**
 - 🌐 **Software Engineer at Meta**
 - 🎓 **MSc in Computer Science**, University of Padua 🇮🇹 · **BSc**, Nazarbayev University 🇰🇿
@@ -22,9 +22,3 @@ I have spent **5+ years** building **frontend** and **mobile** apps that people 
 <p>
   <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,redux,tailwind,nodejs,py,postgres,graphql,git,github,vercel&perline=13" />
 </p>
-
-### ⚡ Right now
-
-- 🌱 Taking a short break and visiting family in Kazakhstan
-- ☕ Back in London soon. Always happy to grab a coffee or a matcha 🍵
-- 🪴 Hobby: keeping office plants alive
